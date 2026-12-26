@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+/* Sistema de diseño Grafito: negro, grises y blanco, sin otro color.
+   Regla central: tono pleno = observado, gris medio (y línea discontinua) = pronosticado, en toda la plataforma.
+   El riesgo y la prioridad se distinguen por la forma de su marca, no por el color. */
+:root {
+  --canvas: #000000; --panel: #1c1c1c; --raised: #2b2b2b; --line: #444444; --track: #3a3a3a;
+  --ink: #ffffff; --muted: #adadad; --focus: #ffffff;
+  --real: #ffffff; --fc: #8c8c8c; --real-ink: #ffffff; --fc-ink: #c4c4c4;
+  --good: #ffffff; --warn: #ffffff; --bad: #ffffff;
+  --btn: #ffffff; --btn-hover: #d6d6d6; --btn-ink: #000000;
+  --seq-lo: #383838; --seq-hi: #ffffff;
+  color-scheme: dark;
+}
+:root[data-theme="light"] {
+  --canvas: #ececec; --panel: #ffffff; --raised: #f0f0f0; --line: #c6c6c6; --track: #dadada;
+  --ink: #000000; --muted: #555555; --focus: #000000;
+  --real: #000000; --fc: #808080; --real-ink: #000000; --fc-ink: #595959;
+  --good: #000000; --warn: #000000; --bad: #000000;
+  --btn: #000000; --btn-hover: #383838; --btn-ink: #ffffff;
+  --seq-lo: #dcdcdc; --seq-hi: #000000;
+  color-scheme: light;
+}
+/* `.deep` invierte el tema para destacar una sola superficie: la meta del mes. */
+.deep {
+  --panel: #e3e3e3; --raised: #d2d2d2; --line: #b0b0b0; --track: #c2c2c2;
+  --ink: #000000; --muted: #4a4a4a; --focus: #000000; --real: #000000; --fc: #787878; --real-ink: #000000; --fc-ink: #4a4a4a;
+  --good: #000000; --warn: #000000; --bad: #000000;
+  color: var(--ink); background: var(--panel); color-scheme: light;
+}
+:root[data-theme="light"] .deep, .side {
+  --panel: #141414; --raised: #2f2f2f; --line: #3a3a3a; --track: #444444;
+  --ink: #ffffff; --muted: #b5b5b5; --focus: #ffffff; --real: #ffffff; --fc: #8c8c8c; --real-ink: #ffffff; --fc-ink: #c4c4c4;
+  --good: #ffffff; --warn: #ffffff; --bad: #ffffff;
+  color: var(--ink); background: var(--panel); color-scheme: dark;
+}
+@theme inline {
+  --color-canvas: var(--canvas); --color-panel: var(--panel); --color-raised: var(--raised); --color-line: var(--line);
+  --color-ink: var(--ink); --color-muted: var(--muted); --color-real: var(--real-ink); --color-fc: var(--fc-ink);
+  --color-good: var(--good); --color-warn: var(--warn); --color-bad: var(--bad); --color-focus: var(--focus);
+  --font-sans: "Onest Variable", system-ui, sans-serif;
+  --radius-sm: 10px; --radius-md: 22px;
+}
+body { background: var(--canvas); color: var(--ink); font-size: 15px; line-height: 1.45; font-variant-numeric: tabular-nums; }
+h1 { font-size: 25px; font-weight: 650; line-height: 1.22; letter-spacing: -.01em; text-wrap: balance; }
+h2 { font-size: 16px; font-weight: 650; line-height: 1.25; }
+.fig { font-family: "Unbounded Variable", system-ui, sans-serif; font-size: 19px; font-weight: 500; letter-spacing: -.03em; line-height: 1.35; }
+.fig-xl { font-size: clamp(32px, 4.6vw, 68px); font-weight: 600; line-height: 1.1; }
+.fig-lg { font-size: clamp(34px, 3.2vw, 46px); font-weight: 600; line-height: 1.15; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+input, select { background: var(--raised); border: 1px solid var(--line); border-radius: 10px; padding: 5px 10px; color: var(--ink); min-height: 32px; }
+input[type="checkbox"] { min-height: 0; accent-color: var(--real); }
+input[type="range"] { appearance: none; padding: 0; border: 0; background: none; cursor: pointer; }
+input[type="range"]::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: var(--line); }
+input[type="range"]::-moz-range-track { height: 6px; border-radius: 3px; background: var(--line); }
+input[type="range"]::-webkit-slider-thumb { appearance: none; width: 18px; height: 18px; margin-top: -6px; border-radius: 50%; background: var(--fc); border: 2px solid var(--panel); box-shadow: 0 0 0 1px var(--fc); }
+input[type="range"]::-moz-range-thumb { width: 16px; height: 16px; border-radius: 50%; background: var(--fc); border: 2px solid var(--panel); }
+th { font-weight: 500; }
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important; } }

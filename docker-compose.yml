@@ -1,0 +1,49 @@
+# Primero: python scripts/init_env.py (crea .env). Después: docker compose up -d --build
+# Datos y modelos de demostración: docker compose --profile demo run --rm demo
+x-api: &api
+  build: { context: ., dockerfile: infrastructure/docker/api.Dockerfile }
+  image: horizonte-api
+  env_file: .env
+  environment: { DB_HOST: db, DB_PORT: 5432, ARTIFACTS_DIR: machine_learning/artifacts }
+  volumes: ["artifacts:/app/machine_learning/artifacts"]
+  restart: unless-stopped
+
+services:
+  db:
+    image: postgres:18
+    environment:
+      POSTGRES_USER: ${DB_OWNER_USER:-horizonte_owner}
+      POSTGRES_PASSWORD: ${DB_OWNER_PASSWORD:?ejecute python scripts/init_env.py}
+      POSTGRES_DB: ${DB_NAME:-horizonte}
+    ports: ["127.0.0.1:${DB_PORT:-5544}:5432"]
+    volumes: ["pgdata:/var/lib/postgresql"]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"], interval: 5s, timeout: 3s, retries: 20 }
+    restart: unless-stopped
+  migrate:
+    <<: *api
+    command: ["sh", "-c", "python scripts/localdb.py bootstrap && python -m alembic upgrade head"]
+    depends_on: { db: { condition: service_healthy } }
+    restart: "no"
+  api:
+    <<: *api
+    ports: ["127.0.0.1:${API_PORT:-8100}:8100"]
+    depends_on: { migrate: { condition: service_completed_successfully } }
+    healthcheck: { test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8100/health', timeout=3)"], interval: 10s, timeout: 5s, retries: 12 }
+  worker:
+    <<: *api
+    command: ["python", "-m", "automation.worker"]
+    depends_on: { migrate: { condition: service_completed_successfully } }
+  web:
+    build: { context: ., dockerfile: infrastructure/docker/web.Dockerfile }
+    image: horizonte-web
+    ports: ["127.0.0.1:${WEB_PORT:-3100}:3100"]
+    depends_on: { api: { condition: service_healthy } }
+    restart: unless-stopped
+  demo:
+    <<: *api
+    profiles: [demo]
+    command: ["sh", "-c", "python -m data_engineering.load --reset && for c in CAFE-DEMO MODA-DEMO; do python -m machine_learning.train --company $$c && python -m machine_learning.predict --company $$c || exit 1; done"]
+    depends_on: { migrate: { condition: service_completed_successfully } }
+    restart: "no"
+
+volumes: { pgdata: {}, artifacts: {} }

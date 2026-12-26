@@ -1,0 +1,13 @@
+.git
+.env
+.venv
+.runtime
+**/__pycache__
+**/node_modules
+**/.next
+frontend/e2e/.auth
+frontend/test-results
+data/synthetic
+data/raw/uploads
+data/exports
+machine_learning/artifacts

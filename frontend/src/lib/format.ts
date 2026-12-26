@@ -1,0 +1,17 @@
+let currency = "MXN";
+export const setCurrency = (c: string) => { currency = c; };
+const nf = (o: Intl.NumberFormatOptions) => new Intl.NumberFormat("es-MX", o);
+type N = number | null | undefined;
+export const DASH = "–";
+export const money = (v: N, d = 0) => v == null ? DASH : nf({ style: "currency", currency, currencyDisplay: "narrowSymbol", minimumFractionDigits: d, maximumFractionDigits: d }).format(v);
+export const compact = (v: N) => v == null ? DASH : nf({ style: "currency", currency, currencyDisplay: "narrowSymbol", notation: "compact", maximumFractionDigits: 1 }).format(v);
+export const num = (v: N, d = 0) => v == null ? DASH : nf({ minimumFractionDigits: d, maximumFractionDigits: d }).format(v);
+export const pct = (v: N, d = 1) => v == null ? DASH : `${num(v, d)}%`;
+export const delta = (v: N) => v == null ? DASH : `${v > 0 ? "+" : ""}${num(v, 1)}%`;
+const parse = (s: string) => new Date(s.length === 10 ? `${s}T12:00:00` : s);
+export const day = (s: string | null | undefined, long = false) => !s ? DASH : parse(s).toLocaleDateString("es-MX", long ? { day: "numeric", month: "long", year: "numeric" } : { day: "2-digit", month: "short" });
+export const dayNum = (s: string | null | undefined) => !s ? DASH : parse(s).toLocaleDateString("es-MX", { day: "2-digit", month: "2-digit", year: "numeric" });
+export const month = (s: string | null | undefined) => !s ? DASH : parse(s).toLocaleDateString("es-MX", { month: "long", year: "numeric" });
+export const stamp = (s: string | null | undefined) => !s ? DASH : parse(s).toLocaleString("es-MX", { dateStyle: "medium", timeStyle: "short" });
+export const shift = (iso: string, n: number) => { const d = parse(iso); d.setDate(d.getDate() + n); return d.toISOString().slice(0, 10); };
+export const ALGO: Record<string, string> = { random_forest: "Random Forest", lightgbm: "LightGBM", ridge: "Regresión lineal (Ridge)", naive: "Naive", seasonal_naive: "Seasonal Naive", seasonal_average: "Promedio estacional", holt_winters: "Holt-Winters", tsb: "TSB (demanda intermitente)" };

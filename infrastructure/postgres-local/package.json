@@ -1,0 +1,6 @@
+{
+  "name": "horizonte-postgres-local",
+  "private": true,
+  "description": "Binarios de PostgreSQL 18 locales al proyecto (alternativa sin Docker en Windows x64).",
+  "dependencies": { "@embedded-postgres/windows-x64": "18.7.0-beta.19" }
+}
