@@ -4,6 +4,10 @@ Aplicación web para empresas con varias sucursales. Muestra qué se vendió, pr
 
 > **Todos los datos son sintéticos.** El piloto usa una cadena ficticia de cafeterías y una segunda empresa ficticia de moda. Las métricas miden qué tan bien se pronostican esos datos, no lo que se obtendría con un negocio real.
 
+**[Probar la demostración](https://nargyzcornejo1975-max.github.io/plataforma-inteligencia-negocios/)**
+
+Abre en el navegador, sin cuenta, y también en el teléfono. Muestra respuestas grabadas del sistema: puedes recorrer los módulos, simular escenarios, atender alertas y descargar reportes. Se usa un filtro a la vez, y los cambios se borran al recargar.
+
 ![Centro de mando: ventas del mes, avance de la meta y calendario con días vendidos y pronosticados](docs/capturas/inicio.jpg)
 
 ## Qué responde
@@ -63,6 +67,8 @@ powershell -ExecutionPolicy Bypass -File scripts\horizonte.ps1 iniciar
 
 La instalación tarda unos 25 minutos porque genera los datos y entrena los modelos. Después, abre http://localhost:3100 y entra con `admin@demo.example` y la clave `DEMO_PASSWORD`, que se genera al azar en `.env`.
 
+Para regenerar la demostración web, con el sistema instalado: `python frontend/demo/capturar.py`, y después, en `frontend/`, `node demo/revisar.mjs` y `node demo/construir.mjs`.
+
 El proyecto nació como «Horizonte»; los comandos y la base conservan ese nombre. Más opciones en [docs/INSTALACION.md](docs/INSTALACION.md).
 
 ## Documentación
@@ -72,5 +78,5 @@ El proyecto nació como «Horizonte»; los comandos y la base conservan ese nomb
 ## Pendiente
 
 - Probarla con datos reales anonimizados.
-- Publicarla en un servidor; hoy funciona en una computadora local.
+- Publicar el sistema completo en un servidor; en línea solo está la demostración con respuestas grabadas.
 - Probar Docker y la integración continua, que están escritos pero no se han ejecutado.

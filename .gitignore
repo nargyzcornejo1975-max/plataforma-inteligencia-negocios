@@ -17,3 +17,7 @@ machine_learning/artifacts/
 *.log
 frontend/e2e/.auth/
 frontend/test-results/
+frontend/.demo/
+frontend/demo/datos/
+frontend/demo/salida/
+frontend/demo/casos.json
