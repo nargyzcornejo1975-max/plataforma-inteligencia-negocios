@@ -1,4 +1,4 @@
 :HL["/plataforma-inteligencia-negocios/_next/static/chunks/410u68yhwol7p.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"mIH7shhFx2t8io899oyEj","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"US6SAgjj1pfWUbQhpHUdX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
