@@ -3,6 +3,9 @@
 ## 0.1.0 (2026-12-21)
 Primera versión funcional.
 
+### Corregido el 29 de diciembre
+- La precisión del pronóstico respondía con error 500 al filtrar por categoría o producto. Ahora no aplica esos filtros, como ya indicaba la página, porque el modelo se evalúa por sucursal.
+
 ### Agregado el 24 de diciembre
 - Reportes PDF y Excel nuevos: cifras principales, hallazgos, gráficas, tablas con totales y notas. En Excel, gráficas editables, filtros y totales con fórmula. El PDF ejecutivo muestra 10 productos; el Excel, todos.
 - Datos: panel «Información guardada» y plantillas de Excel con los códigos de la empresa.

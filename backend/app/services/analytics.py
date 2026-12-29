@@ -179,8 +179,9 @@ def sales_forecast(db: Session, f: Filters, horizon: int) -> dict:
 
 
 def forecast_accuracy(db: Session, f: Filters, lead: int) -> dict:
-    """Backtest: qué se habría pronosticado con `lead` días o más de anticipación frente a lo ocurrido."""
-    w, p = f.where("d", None)
+    """Backtest: qué se habría pronosticado con `lead` días o más de anticipación frente a lo ocurrido.
+    El modelo pronostica por sucursal, así que los filtros de producto y categoría no se aplican."""
+    w, p = replace(f, product_ids=[], category_ids=[]).where("d", None)
     data = rows(db, f"""WITH r AS (SELECT r.id FROM forecast_runs r JOIN model_versions m ON m.company_id=r.company_id AND m.id=r.model_version_id
             WHERE r.kind='backtest' AND r.task='branch_sales' AND m.status='active' ORDER BY r.id DESC LIMIT 1),
         c AS (SELECT DISTINCT ON (d.branch_id, d.target_date) d.* FROM forecasts d, r WHERE d.run_id=r.id AND d.horizon>=:l AND {w}

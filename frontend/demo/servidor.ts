@@ -81,6 +81,8 @@ export async function responder(metodo: string, ruta: string, q: URLSearchParams
     c.set("status", "all");
     return ((await guardada(normal(ruta, [...c]))) as Json[] | undefined)?.map(estado).filter((a) => todas || activa(a.status));
   }
+  // La precisión se mide por sucursal: el sistema tampoco le aplica los filtros de producto y categoría.
+  if (ruta === "/forecasts/accuracy") { q = new URLSearchParams(q); q.delete("product_ids"); q.delete("category_ids"); }
   const r = await guardada(normal(ruta, [...q]));
   if (!r) return undefined;
   if (ruta === "/dashboard" && alertas.size) {
@@ -112,6 +114,5 @@ export async function servidor(destino: string, init: RequestInit = {}): Promise
   }
   const r = await responder(metodo, ruta, new URLSearchParams(consulta), cuerpo);
   if (r !== undefined) return json(r);
-  if (ruta === "/forecasts/accuracy") return no("La precisión se mide por sucursal. Quite el filtro de categoría o producto para verla.");
   return no(metodo === "GET" ? "Esta combinación no está incluida en la demostración. Pruebe con un solo filtro." : "Esta acción no está disponible en la demostración. El sistema completo está en GitHub.");
 }

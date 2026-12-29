@@ -195,6 +195,10 @@ def test_forecast_totals_match_between_models(trained, login):
     assert sum(r["revenue"] for r in ok(c.get(f"{V}/forecasts/demand", params={"horizon": 30}))["rows"]) == pytest.approx(a, abs=0.05)
     acc = ok(c.get(f"{V}/forecasts/accuracy", params={"lead": 7}))
     assert acc["rows"] and all(r["horizon"] >= 7 for r in acc["rows"])
+    # La precisión se mide por sucursal: los filtros de categoría y producto no se aplican
+    pid = ok(c.get(f"{V}/forecasts/demand", params={"horizon": 30}))["rows"][0]["id"]
+    for extra in ({"category_ids": ids[:1]}, {"product_ids": [pid]}):
+        assert ok(c.get(f"{V}/forecasts/accuracy", params={"lead": 7, **extra})) == acc
 
 
 def test_scenario_neutral_and_supply_cap(trained, login):
