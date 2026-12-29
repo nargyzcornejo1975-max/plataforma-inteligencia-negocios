@@ -1,0 +1,54 @@
+﻿Metas por sucursal
+Sucursal,Meta,Acumulado,Cierre proyectado,Cumplimiento,Diferencia,Venta diaria requerida,Probabilidad,Riesgo
+Sucursal Centro,605500.0,356427.1,581887.12,96.1,-23612.88,22642.99,3.62,Alto
+Sucursal Norte,529800.0,345250.7,546722.43,103.19,16922.43,16777.21,96.38,Bajo
+Sucursal Sur,217500.0,141836.85,219144.76,100.76,1644.76,6878.47,50.0,Medio
+Sucursal Aeropuerto,696500.0,405285.25,671832.84,96.46,-24667.16,24267.9,6.52,Alto
+
+Ventas por sucursal
+Sucursal,Ventas netas,Unidades,Descuentos,Participación,Contra año anterior
+Sucursal Aeropuerto,1751794.5,32641.0,11690.6,30.84,12.39
+Sucursal Centro,1736104.85,33100.0,12175.95,30.56,8.29
+Sucursal Norte,1587790.5,30143.0,11567.5,27.95,13.15
+Sucursal Sur,604810.35,11302.0,4862.4,10.65,0.21
+
+Productos
+Producto,Ventas netas,Unidades,Descuentos,Participación,Contra año anterior,Margen bruto,Margen
+Latte,567120.0,9452.0,0.0,9.98,13.38,423509.32,74.68
+Café americano,455070.0,10835.0,0.0,8.01,12.21,354217.76,77.84
+Capuchino,407276.0,7022.0,0.0,7.17,10.5,303984.53,74.64
+Panini de pavo,310806.0,3342.0,0.0,5.47,4.18,186323.67,59.95
+Mocha,249220.0,3665.0,0.0,4.39,15.76,180938.93,72.6
+Latte de calabaza,241106.25,3390.0,13162.5,4.24,9.71,171352.41,71.07
+Frappé moka,236287.5,3226.0,5681.25,4.16,17.47,166605.74,70.51
+Cold brew,226859.6,3841.0,1955.1,3.99,23.74,170380.1,75.1
+Croissant de mantequilla,222768.0,5712.0,0.0,3.92,8.16,147114.33,66.04
+Frappé caramelo,216108.0,2668.0,0.0,3.8,5.25,155943.0,72.16
+Té chai latte,205840.0,3320.0,0.0,3.62,14.66,150561.88,73.15
+Frappé cookies & cream,191403.0,2415.0,4232.25,3.37,13.84,132185.34,69.06
+Bagel con queso crema,189992.0,2794.0,0.0,3.34,12.93,121504.0,63.95
+Dona glaseada,170599.5,6368.0,1336.5,3.0,7.77,120675.42,70.74
+Café helado,170355.3,3369.0,1473.9,3.0,-2.59,127425.3,74.8
+Dona de chocolate,158760.0,5292.0,0.0,2.79,6.79,109541.58,69.0
+Galleta con chispas,150226.0,4846.0,0.0,2.64,5.66,107484.4,71.55
+Frappé matcha,149575.5,1783.0,3762.5,2.63,18.13,102407.24,68.47
+Chocolate caliente,148029.0,2597.0,0.0,2.61,10.31,107276.4,72.47
+Muffin de arándano,142340.0,3235.0,0.0,2.51,1.99,94779.86,66.59
+Rol de canela,135397.0,3115.0,0.0,2.38,9.04,88082.64,65.06
+Ensalada César,112366.0,1177.0,0.0,1.98,5.44,62735.2,55.83
+Agua embotellada,110994.0,4269.0,0.0,1.95,7.6,75443.82,67.97
+Té helado de limón,102413.0,2179.0,0.0,1.8,3.54,81073.04,79.16
+Panqué de plátano,98154.0,2394.0,0.0,1.73,13.65,67689.6,68.96
+Ponche navideño,82058.25,1299.0,7572.75,1.44,0.75,56610.69,68.99
+Jugo de naranja,68994.9,1432.0,681.1,1.21,-1.54,43759.77,63.42
+Termo de acero,59532.0,164.0,0.0,1.05,22.64,33060.76,55.53
+Dona rellena,59139.4,1770.0,438.6,1.04,-5.51,37455.61,63.33
+Taza cerámica,41710.0,215.0,0.0,0.73,-3.15,24462.7,58.65
+
+Qué atender primero
+Prioridad,Motivo,Impacto estimado
+Crítica,Sucursal Aeropuerto: cierre proyectado de 96.5% de la meta; probabilidad estimada de alcanzarla 7%.,24667.16
+Crítica,Sucursal Centro: cierre proyectado de 96.1% de la meta; probabilidad estimada de alcanzarla 4%.,23612.88
+Media,Frappé cookies & cream en Sucursal Aeropuerto: 0 en existencia y 60 en pedido frente a 72 unidades de demanda prevista antes de la próxima entrega (7 d).,978.56
+Media,Café helado en Sucursal Centro: 51 en existencia frente a 64 unidades de demanda prevista antes de la próxima entrega (5 d).,670.09
+Media,Frappé matcha en Sucursal Sur: 4 en existencia y 7 en pedido frente a 14 unidades de demanda prevista antes de la próxima entrega (7 d).,244.24

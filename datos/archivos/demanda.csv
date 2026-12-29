@@ -1,0 +1,31 @@
+﻿SKU,Producto,Categoría,Unidades,Ingreso,Tendencia,Clase,Patrón,Días con faltante
+HOT-01,Café americano,Bebidas calientes,3754.82,155953.61,-3.59,A,Creciente,3
+HOT-02,Latte,Bebidas calientes,3099.5,183826.91,-9.4,A,Creciente,2
+HOT-03,Capuchino,Bebidas calientes,2414.45,138523.08,-5.36,A,Creciente,5
+DON-01,Dona glaseada,Donas,2313.17,57713.45,-1.11,A,Estable,1
+BAK-01,Croissant de mantequilla,Panadería,1920.94,74025.93,-6.99,A,Creciente,5
+DON-02,Dona de chocolate,Donas,1803.28,53468.33,4.1,A,Decreciente,8
+BAK-05,Galleta con chispas,Panadería,1585.95,48550.22,-1.68,A,Estable,3
+COL-04,Agua embotellada,Bebidas frías,1375.95,35355.7,1.69,A,Estable,5
+HOT-04,Mocha,Bebidas calientes,1303.96,87675.6,-0.97,A,Estable,5
+COL-02,Cold brew,Bebidas frías,1257.43,80827.51,2.72,A,Creciente,5
+COL-01,Café helado,Bebidas frías,1203.56,60643.15,14.05,A,Decreciente,3
+FOO-01,Panini de pavo,Alimentos,1127.46,103332.16,-3.39,A,Estable,4
+HOT-05,Té chai latte,Bebidas calientes,1115.43,68372.12,-3.19,A,Estable,6
+BAK-02,Muffin de arándano,Panadería,1104.39,47968.63,0.67,A,Estable,3
+FRA-01,Frappé moka,Frappés,1070.52,79444.46,5.6,B,Estable,3
+BAK-04,Rol de canela,Panadería,1015.9,46159.48,-0.48,B,Decreciente,6
+SEA-02,Ponche navideño,Productos de temporada,976.22,66104.65,-20.7,B,Temporada,9
+FRA-02,Frappé caramelo,Frappés,933.41,74754.18,7.57,B,Decreciente,4
+HOT-06,Chocolate caliente,Bebidas calientes,893.16,50309.67,-0.95,B,Estable,6
+FOO-02,Bagel con queso crema,Alimentos,890.1,59661.71,-5.96,B,Creciente,3
+FRA-03,Frappé cookies & cream,Frappés,842.85,67529.23,8.65,B,Estable,8
+BAK-03,Panqué de plátano,Panadería,781.8,31681.33,-6.94,B,Estable,4
+COL-03,Té helado de limón,Bebidas frías,737.86,34267.62,2.89,C,Estable,5
+DON-03,Dona rellena,Donas,634.03,19955.38,8.95,C,Decreciente,5
+FRA-04,Frappé matcha,Frappés,569.67,48517.59,-2.43,C,Creciente,8
+COL-05,Jugo de naranja,Bebidas frías,444.9,21514.72,-2.96,C,Decreciente,25
+FOO-03,Ensalada César,Alimentos,354.74,34181.27,-11.18,C,Estable,40
+MER-01,Taza cerámica,Merchandise,66.66,12692.4,-0.46,C,Intermitente,4
+MER-02,Termo de acero,Merchandise,54.54,19464.67,-18.8,C,Intermitente,4
+SEA-01,Latte de calabaza,Productos de temporada,0.0,0.0,-100.0,C,Temporada,5

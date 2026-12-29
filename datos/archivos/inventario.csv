@@ -1,0 +1,192 @@
+﻿Compra sugerida
+Sucursal,SKU,Producto,Existencia,En camino,Pedir,Costo,Venta en riesgo,Estado
+Sucursal Aeropuerto,FRA-03,Frappé cookies & cream,0.0,60.0,110.0,2690.6,978.56,Se agotará
+Sucursal Centro,COL-01,Café helado,51.0,0,124.0,1577.28,670.09,Se agotará
+Sucursal Sur,FRA-04,Frappé matcha,4.0,7.0,28.0,739.48,244.24,Se agotará
+Sucursal Centro,HOT-04,Mocha,31.0,38.0,120.0,2230.8,27.47,Se agotará
+Sucursal Aeropuerto,COL-04,Agua embotellada,15.0,103.0,159.0,1321.29,26.62,Se agotará
+Sucursal Aeropuerto,HOT-03,Capuchino,84.0,80.0,214.0,3139.38,0.0,Reordenar
+Sucursal Aeropuerto,HOT-04,Mocha,20.0,72.0,119.0,2212.21,0.0,Reordenar
+Sucursal Aeropuerto,FRA-01,Frappé moka,0.0,78.0,110.0,2367.2,0.0,Reordenar
+Sucursal Aeropuerto,COL-02,Cold brew,38.0,46.0,108.0,1584.36,0.0,Reordenar
+Sucursal Aeropuerto,HOT-05,Té chai latte,46.0,31.0,103.0,1712.89,0.0,Reordenar
+Sucursal Aeropuerto,HOT-06,Chocolate caliente,18.0,61.0,93.0,1455.45,0.0,Reordenar
+Sucursal Aeropuerto,FRA-02,Frappé caramelo,27.0,42.0,93.0,2092.5,0.0,Reordenar
+Sucursal Centro,HOT-05,Té chai latte,39.0,34.0,83.0,1380.29,0.0,Reordenar
+Sucursal Aeropuerto,COL-03,Té helado de limón,20.0,53.0,79.0,772.62,0.0,Reordenar
+Sucursal Centro,FRA-03,Frappé cookies & cream,27.0,38.0,71.0,1736.66,0.0,Reordenar
+Sucursal Norte,FRA-02,Frappé caramelo,19.0,26.0,68.0,1530.0,0.0,Reordenar
+Sucursal Centro,COL-03,Té helado de limón,8.0,54.0,55.0,537.9,0.0,Reordenar
+Sucursal Aeropuerto,FRA-04,Frappé matcha,21.0,34.0,53.0,1399.73,0.0,Reordenar
+Sucursal Centro,FRA-04,Frappé matcha,10.0,43.0,51.0,1346.91,0.0,Reordenar
+Sucursal Sur,COL-02,Cold brew,25.0,0,41.0,601.47,0.0,Reordenar
+Sucursal Centro,DON-02,Dona de chocolate,25.0,13.0,17.0,157.93,0.0,Saludable
+Sucursal Norte,BAK-05,Galleta con chispas,19.0,6.0,14.0,123.2,0.0,Saludable
+Sucursal Aeropuerto,BAK-01,Croissant de mantequilla,18.0,36.0,13.0,171.73,0.0,Saludable
+Sucursal Aeropuerto,DON-02,Dona de chocolate,25.0,21.0,13.0,120.77,0.0,Saludable
+Sucursal Aeropuerto,COL-05,Jugo de naranja,0.0,13.0,13.0,228.93,0.0,Reordenar
+Sucursal Aeropuerto,MER-02,Termo de acero,1.0,5.0,13.0,2098.33,0.0,Reordenar
+Sucursal Centro,COL-05,Jugo de naranja,0.0,10.0,13.0,228.93,0.0,Reordenar
+Sucursal Centro,BAK-04,Rol de canela,1.0,17.0,13.0,197.08,0.0,Saludable
+Sucursal Norte,DON-01,Dona glaseada,35.0,15.0,13.0,101.79,0.0,Saludable
+Sucursal Aeropuerto,FOO-01,Panini de pavo,16.0,20.0,11.0,408.87,0.0,Saludable
+Sucursal Centro,BAK-01,Croissant de mantequilla,29.0,14.0,11.0,145.31,0.0,Saludable
+Sucursal Centro,BAK-05,Galleta con chispas,18.0,17.0,11.0,96.8,0.0,Saludable
+Sucursal Centro,BAK-02,Muffin de arándano,9.0,13.0,11.0,161.37,0.0,Saludable
+Sucursal Centro,FOO-01,Panini de pavo,14.0,3.0,11.0,408.87,0.0,Saludable
+Sucursal Norte,COL-05,Jugo de naranja,4.0,5.0,11.0,193.71,0.0,Reordenar
+Sucursal Aeropuerto,BAK-05,Galleta con chispas,29.0,12.0,10.0,88.0,0.0,Saludable
+Sucursal Norte,BAK-02,Muffin de arándano,6.0,13.0,9.0,132.03,0.0,Saludable
+Sucursal Centro,BAK-03,Panqué de plátano,1.0,16.0,7.0,89.04,0.0,Saludable
+Sucursal Norte,FOO-02,Bagel con queso crema,7.0,11.0,7.0,171.22,0.0,Saludable
+Sucursal Norte,DON-02,Dona de chocolate,17.0,18.0,7.0,65.03,0.0,Saludable
+Sucursal Norte,DON-03,Dona rellena,6.0,9.0,7.0,85.61,0.0,Saludable
+Sucursal Norte,FOO-01,Panini de pavo,2.0,21.0,7.0,260.19,0.0,Saludable
+Sucursal Norte,BAK-04,Rol de canela,16.0,4.0,7.0,106.12,0.0,Saludable
+Sucursal Aeropuerto,FOO-02,Bagel con queso crema,7.0,24.0,6.0,146.76,0.0,Saludable
+Sucursal Aeropuerto,BAK-04,Rol de canela,10.0,20.0,6.0,90.96,0.0,Saludable
+Sucursal Centro,FOO-03,Ensalada César,1.0,6.0,6.0,252.36,0.0,Reordenar
+Sucursal Sur,BAK-01,Croissant de mantequilla,10.0,4.0,6.0,79.26,0.0,Saludable
+Sucursal Sur,DON-02,Dona de chocolate,7.0,5.0,6.0,55.74,0.0,Saludable
+Sucursal Centro,DON-03,Dona rellena,5.0,15.0,5.0,61.15,0.0,Saludable
+Sucursal Norte,BAK-03,Panqué de plátano,17.0,0,5.0,63.6,0.0,Saludable
+Sucursal Aeropuerto,FOO-03,Ensalada César,0.0,14.0,4.0,168.24,0.0,Reordenar
+Sucursal Aeropuerto,BAK-02,Muffin de arándano,11.0,26.0,4.0,58.68,0.0,Saludable
+Sucursal Aeropuerto,BAK-03,Panqué de plátano,11.0,15.0,4.0,50.88,0.0,Saludable
+Sucursal Norte,BAK-01,Croissant de mantequilla,13.0,28.0,4.0,52.84,0.0,Saludable
+Sucursal Centro,FOO-02,Bagel con queso crema,6.0,14.0,3.0,73.38,0.0,Saludable
+Sucursal Centro,DON-01,Dona glaseada,29.0,41.0,3.0,23.49,0.0,Saludable
+Sucursal Norte,FOO-03,Ensalada César,1.0,9.0,3.0,126.18,0.0,Reordenar
+Sucursal Sur,FOO-02,Bagel con queso crema,6.0,3.0,3.0,73.38,0.0,Saludable
+Sucursal Sur,BAK-05,Galleta con chispas,0.0,15.0,3.0,26.4,0.0,Saludable
+Sucursal Sur,COL-05,Jugo de naranja,2.0,2.0,3.0,52.83,0.0,Reordenar
+Sucursal Sur,BAK-03,Panqué de plátano,7.0,1.0,3.0,38.16,0.0,Saludable
+Sucursal Aeropuerto,DON-01,Dona glaseada,58.0,26.0,2.0,15.66,0.0,Saludable
+Sucursal Aeropuerto,DON-03,Dona rellena,9.0,13.0,2.0,24.46,0.0,Saludable
+Sucursal Sur,FOO-01,Panini de pavo,4.0,6.0,2.0,74.34,0.0,Saludable
+Sucursal Sur,DON-01,Dona glaseada,16.0,13.0,1.0,7.83,0.0,Saludable
+Sucursal Sur,BAK-02,Muffin de arándano,2.0,9.0,1.0,14.67,0.0,Saludable
+Sucursal Sur,BAK-04,Rol de canela,0.0,8.0,1.0,15.16,0.0,Saludable
+
+Existencias
+Sucursal,SKU,Producto,Existencia,Cobertura (días),Punto de reorden,Reserva de seguridad,Valor a costo,Estado
+Sucursal Aeropuerto,COL-04,Agua embotellada,15.0,1.1,146.03,38.37,124.65,Se agotará
+Sucursal Aeropuerto,FOO-02,Bagel con queso crema,7.0,0.6,19.68,11.69,171.22,Saludable
+Sucursal Aeropuerto,HOT-01,Café americano,129.0,3.0,253.53,64.93,1198.41,Saludable
+Sucursal Aeropuerto,COL-01,Café helado,78.0,5.7,86.99,30.95,992.16,Saludable
+Sucursal Aeropuerto,HOT-03,Capuchino,84.0,2.9,172.76,48.44,1232.28,Reordenar
+Sucursal Aeropuerto,HOT-06,Chocolate caliente,18.0,1.7,93.59,27.88,281.7,Reordenar
+Sucursal Aeropuerto,COL-02,Cold brew,38.0,3.0,85.13,30.52,557.46,Reordenar
+Sucursal Aeropuerto,BAK-01,Croissant de mantequilla,18.0,0.8,34.29,18.23,237.78,Saludable
+Sucursal Aeropuerto,DON-02,Dona de chocolate,25.0,1.2,31.57,16.43,232.25,Saludable
+Sucursal Aeropuerto,DON-01,Dona glaseada,58.0,1.8,48.18,21.82,454.14,Saludable
+Sucursal Aeropuerto,DON-03,Dona rellena,9.0,1.1,14.09,9.16,110.07,Saludable
+Sucursal Aeropuerto,FOO-03,Ensalada César,0.0,0.0,15.3,7.83,0.0,Reordenar
+Sucursal Aeropuerto,FRA-02,Frappé caramelo,27.0,2.5,73.24,27.21,607.5,Reordenar
+Sucursal Aeropuerto,FRA-03,Frappé cookies & cream,0.0,0.0,91.79,27.72,0.0,Se agotará
+Sucursal Aeropuerto,FRA-04,Frappé matcha,21.0,3.6,57.27,20.66,554.61,Reordenar
+Sucursal Aeropuerto,FRA-01,Frappé moka,0.0,0.0,85.25,30.03,0.0,Reordenar
+Sucursal Aeropuerto,BAK-05,Galleta con chispas,29.0,1.6,27.6,14.83,255.2,Saludable
+Sucursal Aeropuerto,COL-05,Jugo de naranja,0.0,0.0,18.4,8.84,0.0,Reordenar
+Sucursal Aeropuerto,HOT-02,Latte,49.0,1.4,215.53,57.81,742.84,Saludable
+Sucursal Aeropuerto,SEA-01,Latte de calabaza,0.0,90.0,0.0,0.0,0.0,Sin demanda
+Sucursal Aeropuerto,HOT-04,Mocha,20.0,1.4,94.78,32.48,371.8,Reordenar
+Sucursal Aeropuerto,BAK-02,Muffin de arándano,11.0,0.9,21.49,12.72,161.37,Saludable
+Sucursal Aeropuerto,FOO-01,Panini de pavo,16.0,1.0,25.21,13.97,594.72,Saludable
+Sucursal Aeropuerto,BAK-03,Panqué de plátano,11.0,1.2,16.33,10.19,139.92,Saludable
+Sucursal Aeropuerto,SEA-02,Ponche navideño,0.0,0.0,138.14,37.11,0.0,Saludable
+Sucursal Aeropuerto,BAK-04,Rol de canela,10.0,0.8,20.32,11.84,151.6,Saludable
+Sucursal Aeropuerto,MER-01,Taza cerámica,0.0,0.0,13.21,7.27,0.0,Saludable
+Sucursal Aeropuerto,MER-02,Termo de acero,1.0,1.2,10.12,6.09,161.41,Reordenar
+Sucursal Aeropuerto,HOT-05,Té chai latte,46.0,3.6,84.22,29.25,764.98,Reordenar
+Sucursal Aeropuerto,COL-03,Té helado de limón,20.0,2.2,80.01,25.8,195.6,Reordenar
+Sucursal Centro,COL-04,Agua embotellada,71.0,4.7,113.65,32.85,590.01,Saludable
+Sucursal Centro,FOO-02,Bagel con queso crema,6.0,0.9,12.46,8.29,146.76,Saludable
+Sucursal Centro,HOT-01,Café americano,178.0,4.9,216.98,56.93,1653.62,Saludable
+Sucursal Centro,COL-01,Café helado,51.0,4.0,82.75,28.43,648.72,Se agotará
+Sucursal Centro,HOT-03,Capuchino,94.0,4.1,145.42,42.5,1378.98,Saludable
+Sucursal Centro,HOT-06,Chocolate caliente,33.0,4.0,68.39,23.79,516.45,Saludable
+Sucursal Centro,COL-02,Cold brew,52.0,4.3,79.84,28.37,762.84,Saludable
+Sucursal Centro,BAK-01,Croissant de mantequilla,29.0,1.5,28.33,15.28,383.09,Saludable
+Sucursal Centro,DON-02,Dona de chocolate,25.0,1.3,28.43,15.38,232.25,Saludable
+Sucursal Centro,DON-01,Dona glaseada,29.0,1.2,37.28,18.88,227.07,Saludable
+Sucursal Centro,DON-03,Dona rellena,5.0,0.7,13.19,8.79,61.15,Saludable
+Sucursal Centro,FOO-03,Ensalada César,1.0,0.4,11.71,6.46,42.06,Reordenar
+Sucursal Centro,FRA-02,Frappé caramelo,44.0,4.4,67.06,24.25,990.0,Saludable
+Sucursal Centro,FRA-03,Frappé cookies & cream,27.0,3.1,72.1,23.84,660.42,Reordenar
+Sucursal Centro,FRA-04,Frappé matcha,10.0,1.7,55.11,20.05,264.1,Reordenar
+Sucursal Centro,FRA-01,Frappé moka,73.0,7.2,75.81,26.57,1570.96,Saludable
+Sucursal Centro,BAK-05,Galleta con chispas,18.0,1.2,23.22,13.54,158.4,Saludable
+Sucursal Centro,COL-05,Jugo de naranja,0.0,0.0,15.75,7.94,0.0,Reordenar
+Sucursal Centro,HOT-02,Latte,105.0,3.6,185.92,50.51,1591.8,Saludable
+Sucursal Centro,SEA-01,Latte de calabaza,0.0,90.0,0.0,0.0,0.0,Sin demanda
+Sucursal Centro,HOT-04,Mocha,31.0,2.3,88.96,29.86,576.29,Se agotará
+Sucursal Centro,BAK-02,Muffin de arándano,9.0,0.9,17.42,10.55,132.03,Saludable
+Sucursal Centro,FOO-01,Panini de pavo,14.0,1.6,14.88,9.51,520.38,Saludable
+Sucursal Centro,BAK-03,Panqué de plátano,1.0,0.2,12.25,8.39,12.72,Saludable
+Sucursal Centro,SEA-02,Ponche navideño,0.0,0.0,106.93,31.73,0.0,Saludable
+Sucursal Centro,BAK-04,Rol de canela,1.0,0.1,15.68,10.09,15.16,Saludable
+Sucursal Centro,MER-01,Taza cerámica,10.0,18.9,6.5,4.36,802.2,Saludable
+Sucursal Centro,MER-02,Termo de acero,7.0,15.1,6.22,4.11,1129.87,Saludable
+Sucursal Centro,HOT-05,Té chai latte,39.0,3.6,73.33,26.32,648.57,Reordenar
+Sucursal Centro,COL-03,Té helado de limón,8.0,1.2,62.25,21.56,78.24,Reordenar
+Sucursal Norte,COL-04,Agua embotellada,83.0,7.6,97.48,28.6,689.73,Saludable
+Sucursal Norte,FOO-02,Bagel con queso crema,7.0,1.1,11.15,8.71,171.22,Saludable
+Sucursal Norte,HOT-01,Café americano,156.0,4.1,231.89,56.62,1449.24,Saludable
+Sucursal Norte,COL-01,Café helado,51.0,4.7,71.97,25.34,648.72,Saludable
+Sucursal Norte,HOT-03,Capuchino,128.0,4.8,163.43,43.39,1877.76,Saludable
+Sucursal Norte,HOT-06,Chocolate caliente,41.0,4.3,75.74,24.25,641.65,Saludable
+Sucursal Norte,COL-02,Cold brew,47.0,4.1,78.33,26.74,689.49,Saludable
+Sucursal Norte,BAK-01,Croissant de mantequilla,13.0,1.0,20.71,13.37,171.73,Saludable
+Sucursal Norte,DON-02,Dona de chocolate,17.0,1.3,19.46,12.55,157.93,Saludable
+Sucursal Norte,DON-01,Dona glaseada,35.0,1.6,27.65,16.94,274.05,Saludable
+Sucursal Norte,DON-03,Dona rellena,6.0,1.1,9.99,7.93,73.38,Saludable
+Sucursal Norte,FOO-03,Ensalada César,1.0,0.4,10.54,6.2,42.06,Reordenar
+Sucursal Norte,FRA-02,Frappé caramelo,19.0,2.4,57.43,20.94,427.5,Reordenar
+Sucursal Norte,FRA-03,Frappé cookies & cream,18.0,2.7,56.25,19.89,440.28,Saludable
+Sucursal Norte,FRA-04,Frappé matcha,33.0,8.4,38.83,15.66,871.53,Saludable
+Sucursal Norte,FRA-01,Frappé moka,35.0,3.9,62.66,22.69,753.2,Saludable
+Sucursal Norte,BAK-05,Galleta con chispas,19.0,1.6,17.07,11.9,167.2,Saludable
+Sucursal Norte,COL-05,Jugo de naranja,4.0,1.1,13.65,7.18,70.44,Reordenar
+Sucursal Norte,HOT-02,Latte,127.0,4.0,196.63,48.96,1925.32,Saludable
+Sucursal Norte,SEA-01,Latte de calabaza,0.0,90.0,0.0,0.0,0.0,Sin demanda
+Sucursal Norte,HOT-04,Mocha,75.0,6.4,90.44,28.7,1394.25,Saludable
+Sucursal Norte,BAK-02,Muffin de arándano,6.0,0.9,12.44,9.51,88.02,Saludable
+Sucursal Norte,FOO-01,Panini de pavo,2.0,0.3,13.59,9.89,74.34,Saludable
+Sucursal Norte,BAK-03,Panqué de plátano,17.0,2.5,9.84,7.84,216.24,Saludable
+Sucursal Norte,SEA-02,Ponche navideño,35.0,3.2,84.91,25.92,684.6,Saludable
+Sucursal Norte,BAK-04,Rol de canela,16.0,1.9,12.12,9.25,242.56,Saludable
+Sucursal Norte,MER-01,Taza cerámica,0.0,0.0,4.31,3.26,0.0,Saludable
+Sucursal Norte,MER-02,Termo de acero,5.0,16.1,4.39,3.29,807.05,Saludable
+Sucursal Norte,HOT-05,Té chai latte,77.0,7.8,77.86,25.9,1280.51,Saludable
+Sucursal Norte,COL-03,Té helado de limón,32.0,4.8,52.28,19.15,312.96,Saludable
+Sucursal Sur,COL-04,Agua embotellada,39.0,8.7,41.87,15.33,324.09,Saludable
+Sucursal Sur,FOO-02,Bagel con queso crema,6.0,1.9,7.28,4.74,146.76,Saludable
+Sucursal Sur,HOT-01,Café americano,76.0,6.4,87.81,26.35,706.04,Saludable
+Sucursal Sur,COL-01,Café helado,3.0,0.7,28.71,13.08,38.16,Saludable
+Sucursal Sur,HOT-03,Capuchino,46.0,6.2,57.12,20.1,674.82,Saludable
+Sucursal Sur,HOT-06,Chocolate caliente,29.0,9.7,29.21,12.08,453.85,Saludable
+Sucursal Sur,COL-02,Cold brew,25.0,6.3,32.69,13.88,366.75,Reordenar
+Sucursal Sur,BAK-01,Croissant de mantequilla,10.0,1.4,12.36,7.28,132.1,Saludable
+Sucursal Sur,DON-02,Dona de chocolate,7.0,1.2,10.75,6.59,65.03,Saludable
+Sucursal Sur,DON-01,Dona glaseada,16.0,1.6,16.69,9.26,125.28,Saludable
+Sucursal Sur,DON-03,Dona rellena,2.0,0.9,5.05,3.97,24.46,Saludable
+Sucursal Sur,FOO-03,Ensalada César,1.0,1.3,3.44,2.33,42.06,Reordenar
+Sucursal Sur,FRA-02,Frappé caramelo,33.0,9.4,27.82,12.6,742.5,Saludable
+Sucursal Sur,FRA-03,Frappé cookies & cream,31.0,8.9,33.58,13.14,758.26,Saludable
+Sucursal Sur,FRA-04,Frappé matcha,4.0,1.7,20.77,10.07,105.64,Se agotará
+Sucursal Sur,FRA-01,Frappé moka,34.0,8.2,32.56,14.01,731.68,Saludable
+Sucursal Sur,BAK-05,Galleta con chispas,0.0,0.0,11.37,6.45,0.0,Saludable
+Sucursal Sur,COL-05,Jugo de naranja,2.0,1.5,5.4,3.3,35.22,Reordenar
+Sucursal Sur,HOT-02,Latte,36.0,3.0,78.52,25.01,545.76,Saludable
+Sucursal Sur,SEA-01,Latte de calabaza,0.0,90.0,0.0,0.0,0.0,Sin demanda
+Sucursal Sur,HOT-04,Mocha,31.0,7.5,32.14,13.83,576.29,Saludable
+Sucursal Sur,BAK-02,Muffin de arándano,2.0,0.5,7.64,4.96,29.34,Saludable
+Sucursal Sur,FOO-01,Panini de pavo,4.0,1.1,7.26,4.98,148.68,Saludable
+Sucursal Sur,BAK-03,Panqué de plátano,7.0,2.6,6.8,4.44,89.04,Saludable
+Sucursal Sur,SEA-02,Ponche navideño,45.0,8.7,47.69,16.58,880.2,Saludable
+Sucursal Sur,BAK-04,Rol de canela,0.0,0.0,6.15,4.4,0.0,Saludable
+Sucursal Sur,MER-01,Taza cerámica,4.0,19.5,3.2,2.53,320.88,Saludable
+Sucursal Sur,MER-02,Termo de acero,3.0,19.0,2.7,2.29,484.23,Saludable
+Sucursal Sur,HOT-05,Té chai latte,37.0,9.7,30.42,13.13,615.31,Saludable
+Sucursal Sur,COL-03,Té helado de limón,12.0,4.6,23.49,10.77,117.36,Saludable

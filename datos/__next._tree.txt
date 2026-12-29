@@ -1,0 +1,6 @@
+:HL["/plataforma-inteligencia-negocios/_next/static/chunks/410u68yhwol7p.css","style"]
+:HC["/",""]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"datos","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"(app)","h":96,"c":"$Q2"}]]
+0:{"b":"mIH7shhFx2t8io899oyEj","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

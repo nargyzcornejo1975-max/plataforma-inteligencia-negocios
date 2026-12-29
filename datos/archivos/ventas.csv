@@ -1,0 +1,50 @@
+﻿Ventas por sucursal
+Sucursal,Ventas netas,Unidades,Descuentos,Participación,Contra año anterior
+Sucursal Aeropuerto,1751794.5,32641.0,11690.6,30.84,12.39
+Sucursal Centro,1736104.85,33100.0,12175.95,30.56,8.29
+Sucursal Norte,1587790.5,30143.0,11567.5,27.95,13.15
+Sucursal Sur,604810.35,11302.0,4862.4,10.65,0.21
+
+Ventas por categoría
+Categoría,Ventas netas,Unidades,Descuentos,Participación,Contra año anterior
+Bebidas calientes,2032555.0,36891.0,0.0,35.78,12.71
+Frappés,793374.0,10092.0,13676.0,13.97,13.14
+Panadería,748885.0,19302.0,0.0,13.18,7.25
+Bebidas frías,679616.8,15090.0,4110.1,11.96,7.81
+Alimentos,613164.0,7313.0,0.0,10.79,6.99
+Donas,388498.9,13430.0,1775.1,6.84,5.13
+Productos de temporada,323164.5,4689.0,20735.25,5.69,7.29
+Merchandise,101242.0,379.0,0.0,1.78,10.51
+
+Ventas por producto
+Producto,Ventas netas,Unidades,Descuentos,Participación,Contra año anterior
+Latte,567120.0,9452.0,0.0,9.98,13.38
+Café americano,455070.0,10835.0,0.0,8.01,12.21
+Capuchino,407276.0,7022.0,0.0,7.17,10.5
+Panini de pavo,310806.0,3342.0,0.0,5.47,4.18
+Mocha,249220.0,3665.0,0.0,4.39,15.76
+Latte de calabaza,241106.25,3390.0,13162.5,4.24,9.71
+Frappé moka,236287.5,3226.0,5681.25,4.16,17.47
+Cold brew,226859.6,3841.0,1955.1,3.99,23.74
+Croissant de mantequilla,222768.0,5712.0,0.0,3.92,8.16
+Frappé caramelo,216108.0,2668.0,0.0,3.8,5.25
+Té chai latte,205840.0,3320.0,0.0,3.62,14.66
+Frappé cookies & cream,191403.0,2415.0,4232.25,3.37,13.84
+Bagel con queso crema,189992.0,2794.0,0.0,3.34,12.93
+Dona glaseada,170599.5,6368.0,1336.5,3.0,7.77
+Café helado,170355.3,3369.0,1473.9,3.0,-2.59
+Dona de chocolate,158760.0,5292.0,0.0,2.79,6.79
+Galleta con chispas,150226.0,4846.0,0.0,2.64,5.66
+Frappé matcha,149575.5,1783.0,3762.5,2.63,18.13
+Chocolate caliente,148029.0,2597.0,0.0,2.61,10.31
+Muffin de arándano,142340.0,3235.0,0.0,2.51,1.99
+Rol de canela,135397.0,3115.0,0.0,2.38,9.04
+Ensalada César,112366.0,1177.0,0.0,1.98,5.44
+Agua embotellada,110994.0,4269.0,0.0,1.95,7.6
+Té helado de limón,102413.0,2179.0,0.0,1.8,3.54
+Panqué de plátano,98154.0,2394.0,0.0,1.73,13.65
+Ponche navideño,82058.25,1299.0,7572.75,1.44,0.75
+Jugo de naranja,68994.9,1432.0,681.1,1.21,-1.54
+Termo de acero,59532.0,164.0,0.0,1.05,22.64
+Dona rellena,59139.4,1770.0,438.6,1.04,-5.51
+Taza cerámica,41710.0,215.0,0.0,0.73,-3.15
